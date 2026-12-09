@@ -5,6 +5,7 @@ import com.botmaker.sdk.api.bot.LaunchChoice;
 import com.botmaker.sdk.api.bot.SdkValue;
 import com.botmaker.sdk.api.capture.CaptureSource;
 import java.time.ZoneId;
+import com.botmaker.sdk.api.capture.Place;
 
 /**
  * Parameters of com.github.BotMakerDev:botmaker-sdk for this bot, each one method, whole: its name, its type and,
@@ -28,5 +29,11 @@ public class Game {
     @Param.Shown(description = "The game server's time zone, that its daily reset is read in")
     public ZoneId gameZone() {
         return ZoneId.of("Europe/Paris");
+    }
+
+    @SdkValue(SdkValue.Id.PLACE)
+    @Param.Shown(description = "Where this run plays")
+    public Place place() {
+        return Place.android("");
     }
 }
