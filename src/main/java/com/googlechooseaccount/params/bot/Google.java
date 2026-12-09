@@ -9,6 +9,7 @@ import com.botmaker.bot.params.Param;
 @Param
 public class Google {
 
+    @GoogleChooseAccountParam(GoogleChooseAccountParam.Id.ACCOUNT)
     public String account() {
         return "";
     }
