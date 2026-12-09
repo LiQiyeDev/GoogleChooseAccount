@@ -4,6 +4,9 @@ import com.botmaker.sdk.api.bot.SdkValue;
 import com.botmaker.sdk.api.screens.Screen;
 import com.botmaker.sdk.api.screens.Setup;
 import com.botmaker.sdk.api.screens.Button;
+import com.botmaker.sdk.api.screens.Mark;
+import com.botmaker.sdk.api.screens.Caption;
+import com.botmaker.sdk.api.screens.Area;
 
 /**
  * Values com.github.BotMakerDev:botmaker-sdk keeps in step with its own windows.
@@ -14,6 +17,8 @@ import com.botmaker.sdk.api.screens.Button;
 public final class Screens {
     public static final class ChooseAnAccount extends Screen {
         public final Button addAnotherAccount = Button.of(Pictures.ADD_ANOTHER_ACCOUNT).never("adds a Google account to the device");
+        public final Mark chooseAnAccount = Mark.of(Caption.of(Texts.CHOOSE_AN_ACCOUNT,
+                Area.of(Pictures.ADD_ANOTHER_ACCOUNT, 2.306, -9.062, 6.944, 1.094)));
 
         @Override
         public Setup setup() {
