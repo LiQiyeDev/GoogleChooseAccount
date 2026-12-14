@@ -20,8 +20,8 @@ public final class Screens {
         public final Button addAnotherAccount = Button.of(Pictures.ADD_ANOTHER_ACCOUNT).never("adds a Google account to the device");
         public final Mark chooseAnAccount = Mark.of(Caption.of(Texts.CHOOSE_AN_ACCOUNT,
                 Area.of(Pictures.ADD_ANOTHER_ACCOUNT, 2.306, -9.062, 6.944, 1.094)));
-        public final Button pickAccount = Button.of(
-                Caption.saying(Google::account, Area.of(Pictures.ADD_ANOTHER_ACCOUNT, -0.333, -5.625, 12.222, 5.156)));
+        public final Button pickAccount = Button.of(Caption.saying(Google::account, Area.of(Pictures.ADD_ANOTHER_ACCOUNT, -0.333, -5.625, 12.222, 5.156)))
+                .leaving();
 
         @Override
         public Setup setup() {
